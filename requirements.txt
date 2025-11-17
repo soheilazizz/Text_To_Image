@@ -1,6 +1,4 @@
-accelerate
-diffusers
-invisible_watermark
-torch
-transformers
-xformers
+gradio>=4.0.0
+openai>=1.0.0
+pillow
+numpy
